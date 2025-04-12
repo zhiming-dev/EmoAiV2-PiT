@@ -1,0 +1,11 @@
+flask
+flask_cors
+numpy
+# opencv-python
+opencv-python-headless
+Pillow
+matplotlib
+
+-f https://download.pytorch.org/whl/cpu/torch_stable.html
+torch==2.3.0
+torchvision

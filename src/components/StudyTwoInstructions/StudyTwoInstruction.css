@@ -1,0 +1,43 @@
+.subtitle {
+    font-size: 32px; 
+    font-weight: bold; 
+}
+
+.video-iframe {
+    height: 20vh ;
+    aspect-ratio: 16/9;
+}
+
+.img-studytwo{
+    border-radius: 0 !important;
+}
+
+.button.annotation-control-btn:disabled {
+    opacity: 1;        
+    cursor: default;     
+    background: var(--body-color);
+    border: solid 2px var(--text-color);
+    color: var(--text-color);  
+}
+
+.icon-image {
+    position: relative;
+}
+
+.icon-image img {
+    width: 100%;
+}
+
+
+
+.zoomed-in img {
+    width: 100%;
+    object-fit: cover;
+}
+
+
+.blur-overlay {
+    backdrop-filter: blur(10px);
+    transition: backdrop-filter 0.3s ease;
+    background-color: rgba(255, 2255, 255, 0.8),
+}

@@ -1,0 +1,65 @@
+.status-row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    gap: 20px;
+}
+
+
+.status-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.status-text {
+    display: flex;
+    align-items: center;
+    gap: 8px; 
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-weight: 600;
+}
+
+.online { 
+    color: green;
+}
+
+.offline { 
+    color: red;
+}
+
+.status i {
+    margin-right: 0.25rem;
+}
+
+.status-banner{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100vw;
+    border: 1px solid #ccc;
+    padding: 1.75rem 0.75rem 0 0.75rem;
+}
+
+.preview-image-container {
+    cursor: pointer;
+    border: 2px dashed #ccc;
+    padding: 0.75rem;
+    border-radius: 0.5rem;
+    text-align: center;
+    width: 100%;
+    height: 20rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #f8f9fa;
+    overflow: hidden;
+}
+
+

@@ -1,0 +1,72 @@
+/* ====== Spinning Loader ====== */
+.loader {
+    display: none;
+    height: 50px;
+    width: 50px;
+    border: 3px solid transparent;
+    margin-left: 1rem;
+    border-top-color: #34a7ff;
+    border-radius: 50%;
+    -webkit-animation: spin7 1.5s ease infinite;
+            animation: spin7 1.5s ease infinite;
+  }
+  
+.loader:before {
+    content: "";
+    position: absolute;
+    top: 7px;
+    right: 7px;
+    bottom: 7px;
+    left: 7px;
+    border: 3px solid transparent;
+    border-radius: 50%;
+    border-top-color: #ff2727;
+    -webkit-animation: spin7 3s linear infinite;
+            animation: spin7 3s linear infinite;
+}
+
+.loader:after {
+    content: "";
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    bottom: 15px;
+    left: 15px;
+    border: 3px solid transparent;
+    border-radius: 50%;
+    border-top-color: #2cf204;
+    -webkit-animation: spin7 1.5s ease infinite;
+            animation: spin7 1.5s ease infinite;
+}
+
+.loading {
+    display: block;
+}
+
+@-webkit-keyframes spin7 {
+    from {
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+    }
+    to {
+        -webkit-transform: rotate(359deg);
+                transform: rotate(359deg);
+    }
+}
+
+@keyframes spin7 {
+    from {
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+    }
+    to {
+        -webkit-transform: rotate(359deg);
+                transform: rotate(359deg);
+        -webkit-transform: rotate(359deg);
+                transform: rotate(359deg);
+    }
+}
+
+/* ====== End Spinning Loader ====== */

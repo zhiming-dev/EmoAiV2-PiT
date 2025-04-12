@@ -1,0 +1,22 @@
+.cookie-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+}
+
+.cookie-overlay-content {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    background: var(--tab-content-background-color);
+    color: var(--text-color);
+    padding: 1em;
+    text-align: center;
+    font-size: larger;
+    z-index: 1000;
+}

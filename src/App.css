@@ -1,0 +1,422 @@
+/* ====== General Styling ====== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+*{
+    font-family: 'Poppins', sans-serif;
+}
+
+:root{
+    /* ====== Colors ====== */
+    --body-color: rgb(255, 255, 255);
+    --navbar-color: rgb(255, 255, 255);
+    /* --primary-color: #3685fb; */
+    --primary-color: #005de8;
+    --text-color: #181818;
+    --indicator-color:#1f1e4d;
+    --selection-bg-color: rgb(228, 236, 240);
+    /* --code-bg-primary: #f6f6f6; */
+    --code-bg-primary: #f5f8ff;
+    --volumn-bar-color:#916448;
+    --primary-shadow-color:#8cbaff57;
+    --tab-content-background-color: radial-gradient(circle, #ffffff, #ffffff);
+    /* --tab-content-background-color: radial-gradient(circle, #d7dfd5, #d9e8f7); */
+    --card-color: #eff3f871;
+    --progress-bar-color: linear-gradient(90deg, #00bfff, #007bff);
+    --progress-bar-color: linear-gradient(90deg, #00bfff, var(--primary-color));
+    /* --tab-content-background-color: linear-gradient(250deg, #9f9cff9c, rgba(255,0,0,0) 70.7%),
+    linear-gradient(90deg, #b8cffd, rgba(0,0,255,0) 70.7%); */
+
+    /* ====== Emotion Colors ====== */
+    --happy-color: #ffde0a;
+    --sad-color: #005effcc;
+    --angry-color: #f83939cc;
+    --surprised-color: #e94ce1cc;
+    --fearful-color: #555555cc;
+    --disgusted-color: #56b456cc;
+    --neutral-color: #c0afa5cc;
+    --contempt-color: #939e7bcc;
+
+    /* ====== Button colors ====== */
+    --process-button-color : #81ff94; 
+    --danger-button-color :#fd7b7b;
+
+    
+
+    /* ====== Transitions ====== */
+    --tran-03: all 0.1s ease-in-out;
+    --tran-04: all 0.12s ease-in-out;
+    --tran-05: all 0.15s ease-in-out;
+    --tran-q: all transform 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.25);
+}
+
+body{
+    background-color: var(--body-color);
+    transition: var(--tran-05);
+    color: var(--text-color);
+}
+
+::selection{
+    background-color: var(--text-color);
+    color: var(--selection-bg-color)
+}
+
+.content {
+    position: absolute;
+    /* align-items: center; */
+    min-height: 90vh;
+    width: 100%;
+    line-height: 1.5;
+    background: var(--navbar-color);
+    transition: var(--tran-05);
+}
+
+.tabcontent {
+    padding-left: 3vw;
+    padding-right: 3vw;
+    min-height: 90vh;
+    text-align: left;
+    border-radius: 0.5em;
+    font-size: 20px;
+    font-weight: 400;
+    color: var(--text-color);
+    transition: var(--tran-03);
+    background: var(--tab-content-background-color);
+}
+
+.row {
+    margin-bottom: 1em;
+}
+
+body.dark{
+    --body-color: #292828;
+    --navbar-color: #242526;
+    --primary-color: #3a3b3c;
+    --text-color: rgb(255, 252, 240);
+    --selection-bg-color: rgb(82, 85, 87);
+    --code-bg-primary: #1a1a1f;
+    --volumn-bar-color:#fff;
+    --primary-shadow-color:rgba(225,255,255,0.1);
+    /* --tab-content-background-color: linear-gradient(250deg, #1f1d569c, rgba(255,0,0,0) 70.7%),
+    linear-gradient(90deg, #15294e, rgba(28, 28, 86, 0) 70.7%); */
+
+    --tab-content-background-color: radial-gradient(circle, #232323, #18191a);
+    --card-color: #29282871;
+}
+
+
+body.dark .home .text,
+body.dark .navbar header .toggle,
+body.dark .navbar li a:hover .icon,
+body.dark .navbar li a:hover .text{
+    color: var(--text-color);
+}
+
+a:link, a:visited {
+    color: var(--text-color);
+}
+
+.message-card{
+    margin-top: 1em;
+    display: flex;
+    position: relative;
+    padding: 1.25em;
+    z-index: 1;
+    border-radius: 10px;
+    box-shadow: 0.2em 0.2em 1em rgb(0 0 0 / 50%);
+    background-color: var(--card-color)
+}
+
+.button {
+    /* box-shadow: 0px 10px 12px 1.5px rgba(40, 163, 251, 0.42); */
+    box-shadow: 0px 2.5px 2.5px 1.5px var(--primary-shadow-color);
+    height: 2.25rem;
+    border-radius: 0.5rem;
+    border: none;
+    font-size: 16px;
+
+    cursor: pointer;
+    border: 2px solid var(--primary-color);
+    background: white;
+    color: var(--primary-color);
+}
+
+/* .button {
+    background: var(--primary-color);
+    color: white;
+    box-shadow: 0px 2.5px 2.5px 1.5px var(--primary-shadow-color);
+    height: 2.25rem;
+    border-radius: 0.5rem;
+    border: none;
+    font-size: 16px;
+} */
+
+  
+.button:hover {
+  cursor: pointer;
+  border: 1px solid var(--primary-color);
+  background:var(--primary-color);
+  color: white;
+}
+
+
+.form-select, .form-control,
+.input-group-append, .input-group-text{
+    color:var(--text-color) !important;
+    border-color: transparent !important;
+    background-color: var(--navbar-color) !important;
+    transition: var(--tran-04) !important;
+}
+
+
+.mandatory-asterisk {
+    color: red;
+    margin-right: 0.25rem;
+}
+
+
+.form-group {
+    margin-top: 15px;
+    max-width: 300px;
+}
+
+.form-check + .form-check {
+    margin-top: 10px;
+}
+
+
+
+/* ====== End General Styling ====== */
+
+
+/* ====== Spinning Loader ====== */
+.loader {
+    height: 50px;
+    width: 50px;
+    border: 3px solid transparent;
+    border-top-color: #34a7ff;
+    border-radius: 50%;
+    -webkit-animation: spin7 1.5s ease infinite;
+            animation: spin7 1.5s ease infinite;
+  }
+  
+.loader:before {
+    content: "";
+    position: absolute;
+    top: 7px;
+    right: 7px;
+    bottom: 7px;
+    left: 7px;
+    border: 3px solid transparent;
+    border-radius: 50%;
+    border-top-color: #ff2727;
+    -webkit-animation: spin7 3s linear infinite;
+            animation: spin7 3s linear infinite;
+}
+
+.loader:after {
+    content: "";
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    bottom: 15px;
+    left: 15px;
+    border: 3px solid transparent;
+    border-radius: 50%;
+    border-top-color: #2cf204;
+    -webkit-animation: spin7 1.5s ease infinite;
+            animation: spin7 1.5s ease infinite;
+}
+
+@-webkit-keyframes spin7 {
+    from {
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+    }
+    to {
+        -webkit-transform: rotate(359deg);
+                transform: rotate(359deg);
+    }
+}
+
+@keyframes spin7 {
+    from {
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+    }
+    to {
+        -webkit-transform: rotate(359deg);
+                transform: rotate(359deg);
+        -webkit-transform: rotate(359deg);
+                transform: rotate(359deg);
+    }
+}
+
+/* ====== End Spinning Loader ====== */
+
+.toHide{
+    display: none !important;
+}
+
+.errorCode{
+    color:red;
+}
+
+/* ====== basic-grid-layout ====== */
+.basic-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.text-grid{
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: repeat(auto-fill, minmax(25vw, 1fr));
+}
+
+
+.custom-container{
+    margin-left: 5vw !important;
+    margin-right: 5vw !important;
+    min-width: 80vw;
+}
+
+
+.grid-container-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+}
+
+
+.grid-container-5 {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+}
+
+.grid-item {
+    padding: 0.1rem 0.5rem;
+    border-radius: 4px;
+}
+
+.visualization-images {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+
+.text-decoration-none {
+    color: var(--text-color);
+}
+
+/* Customized Bootstrap */
+.popover{
+    --bs-popover-max-width: 45vw !important;
+    --bs-popover-bg: var(--navbar-color) !important;
+    --bs-popover-body-color: var(--text-color) !important;
+    --bs-popover-header-color: #000000 !important;
+} 
+
+.progress-bar{
+    background-color: var(--emo-color) !important;
+}
+
+/* img{
+    border-radius: 2.5%;
+} */
+
+
+/* Custmized driver.js */
+.driver-popover {
+    min-width: 20vw !important;
+}
+
+.driver-popover > * {
+    font-family: 'Poppins', sans-serif !important;
+}
+
+.driver-popover.driverjs-theme {
+    background-color: var(--selection-bg-color) !important;
+    color: #000;
+}
+
+.driver-popover.driverjs-theme .driver-popover-title {
+  font-size: 1.45rem;
+  color: var(--text-color);
+}
+
+.driver-popover.driverjs-theme .driver-popover-progress-text,
+.driver-popover.driverjs-theme .driver-popover-description {
+  font-size: 1rem;
+  padding: 0 1.25rem 0 0;
+  color: var(--text-color);
+}
+
+.driver-popover.driverjs-theme .driver-popover-close-btn{
+    background-color: transparent;
+}
+
+.driver-popover.driverjs-theme button {
+  flex: 1;
+  text-align: center;
+  background-color: var(--primary-color);
+  color: var(--text-color);
+  text-shadow: none;
+  font-size: 1rem;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: var(--tran-03);
+}
+
+.driver-popover.driverjs-theme button:hover {
+  color: var(--primary-color);
+}
+
+.driver-popover.driverjs-theme .driver-popover-navigation-btns {
+  justify-content: space-between;
+  gap: 3px;
+}
+
+
+.happy {
+    --emo-color: var(--happy-color);
+    color: #978300 !important;
+}
+
+.sad {
+    --emo-color: var(--sad-color);
+}
+
+.angry {
+    --emo-color: var(--angry-color);
+}
+
+.surprised, .surprise {
+    --emo-color: var(--surprised-color);
+}
+
+.fearful, .fear{
+    --emo-color: var(--fearful-color);
+}
+
+.disgusted, .disgust {
+    --emo-color: var(--disgusted-color);
+}
+
+.neutral{
+    --emo-color: var(--neutral-color);
+    color: var(--text-color);
+}
+
+.contempt {
+    --emo-color: var(--contempt-color);
+}
+
+.success {
+    color: #4CAF50;
+}
+
+.failure {
+    color: #f44336;
+}

@@ -1,0 +1,248 @@
+#imageLayerContainer {
+    position: relative;
+    display: flex;
+    justify-content: left; /* Keeps existing horizontal spacing */
+    align-items: flex-start; /* Aligns items at the top */
+}
+
+#imageInput {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    margin-bottom: 1rem;
+    background: #000000;
+    border-radius: 10px;
+    display: block;
+    object-fit: contain;
+}
+
+
+#imageCanvas {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: auto;
+}
+
+#videoOverlay {
+    position: absolute;
+    width: 100%;
+    border-radius: 10px;
+    object-fit: contain;
+    transform: scaleX(-1);
+    -webkit-transform: scaleX(-1); 
+}
+
+.visualization-images {
+    max-width: 20vw;
+    aspect-ratio: 4 / 3;
+    margin: 0.5rem;
+    background: #000000;
+    border-radius: 10px;
+    overflow: hidden;
+    position: relative;
+    object-fit: contain;
+
+}
+
+.visualization-images img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Ensures the image covers the entire div */
+    border-radius: 10px;
+}
+
+.annotation-controls-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 1em;
+}
+
+.annotation-controls {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.annotation-control-btn {
+    min-height: 4rem;
+    min-width: 4vw;
+    max-width: 10vw;
+    background: var(--body-color);
+    border: solid 1px var(--text-color);
+    color: var(--text-color);
+}
+
+.annotation-control-btn:hover {
+    background: var(--text-color);
+    border: solid 1px var(--body-color);
+    color: var(--body-color);
+    border: 1.5px solid var(--body-color);
+}
+
+.form-select, .form-control,
+.input-group-append, .input-group-text {
+    color: var(--text-color) !important;
+}
+
+.prediction-table {
+    width: 100%; /* Ensure the table takes full width */
+    border-collapse: collapse; /* Remove the space between table borders */
+    overflow: hidden; /* Ensure content does not overflow the table's boundaries */
+    margin-top: 1rem; /* Add some margin at the top for better spacing */
+}
+
+.prediction-table thead th {
+    background: rgba(255, 255, 255, 0.15); /* Slightly transparent white background */
+    backdrop-filter: blur(10px); /* Apply blur effect */
+    color: var(--text-color); /* Text color */
+    text-align: left; /* Align text to the left */
+    padding: 1rem; /* Add padding for better spacing */
+}
+
+.prediction-table tbody td {
+    background: rgba(255, 255, 255, 0.1); /* Slightly transparent white background */
+    backdrop-filter: blur(10px); /* Apply blur effect */
+    color: var(--text-color); /* Text color */
+    padding: 1rem; /* Add padding for better spacing */
+    border-bottom: 1px solid rgba(255, 255, 255, 0.2); /* Add a subtle border for separation */
+}
+
+.prediction-table tbody tr:last-child td {
+    border-bottom: none; /* Remove border from the last row */
+}
+
+.prediction-table tbody tr:hover {
+    background: rgba(255, 255, 255, 0.2); /* Highlight row on hover */
+}
+
+.prediction-table thead {
+    backdrop-filter: blur(10px); /* Apply blur effect */
+}
+
+.prediction-table tbody {
+    backdrop-filter: blur(10px); /* Apply blur effect */
+}
+
+.intro-svg {
+    width: 100%;
+}
+
+.intro-arrow-svg {
+    width: 100%;
+    margin-left: 3vw;
+    padding-right: 4vw;
+}
+
+.button-green,
+.process-image-button {
+    background: var(--process-button-color);
+    /* color: white; */
+    /* background-color: white; */
+}
+
+.button-disabled {
+    background-color: #d3d3d3;
+    color: #949494;
+    cursor: not-allowed !important;
+}
+
+.button-danger {
+    background: var(--danger-button-color);
+    color: white;
+}
+
+.button-danger:hover {
+    background: darkred;
+    color:rgb(255, 255, 255);
+}
+
+.annotation-control-btn .active {
+    color: var(--primary-color);
+}
+
+.select-photo-button,
+.process-image-button, 
+.select-from-gallery-button,
+.upload-image-button,
+.capture-photo-button,
+.start-camera-button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    height: fit-content;
+    gap: 0.1rem;
+}
+
+.control-button-text {
+    font-size: 0.75rem;
+}
+
+.control-button-icon {
+    font-size: 1.75rem;
+}
+
+.info-icon {
+    font-size: 1.2rem;
+    margin-left: 0.5rem;
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+@media (max-width: 765px) {
+    .main-frame {
+        flex-direction: column;
+    }
+
+    .visualization-images {
+        width: 100%;
+        aspect-ratio: 4 / 3;
+        margin: 0.5rem;
+        background: #000000;
+        border-radius: 10px;
+        overflow: hidden;
+    }
+
+    .annotation-controls-container {
+        padding-left: 2vw;
+        padding-right: 2vw;
+        padding-bottom: 1rem;
+    }
+
+    .annotation-controls {
+        min-height: 3rem;
+        min-width: 3rem;
+    }
+}
+
+.trigger_info .text{ 
+    background: transparent !important; 
+    color: var(--text-color);   
+}
+
+.trigger_info ::selection{
+    background-color: var(--body-color) !important;
+}
+
+.tooltip {
+    position: absolute;
+    top: 105%;
+    left: 50%; 
+    transform: translateX(-50%);
+    width: 250px;
+    background-color: #ffffff;
+    color: #000000; /* 重置字体颜色 */
+    padding: 10px;
+    border-radius: 4px;
+    opacity: 0;
+    font-size: medium;
+    transition: opacity 0.2s;
+    text-align: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+  }
+

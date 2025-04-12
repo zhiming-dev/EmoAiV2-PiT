@@ -1,0 +1,36 @@
+.collapsible-container {
+    z-index: 10;
+}
+
+.instruction-parent {
+    background: var(--body-color);
+    width: fit-content;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: left;
+    overflow: hidden;
+    box-shadow: 0.15em 0.15em 0.5em rgb(0 0 0 / 50%);
+    padding-right: 1rem;
+}
+
+.instruction-parent[data-isopen="true"] {
+    width: auto;
+    height: auto;
+    padding: 20px;
+}
+
+.instruction-child {
+    width: 40px;
+    height: 40px;
+    background: var(--primary-color);
+    border-radius: 50%;
+    flex-shrink: 0;
+    margin-right: 0.5rem;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-weight: bold;
+}

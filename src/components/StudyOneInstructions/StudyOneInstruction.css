@@ -1,0 +1,93 @@
+.subtitle {
+    font-size: 32px; 
+    font-weight: bold; 
+}
+
+.video-iframe {
+    height: 20vh ;
+    aspect-ratio: 16/9;
+}
+
+.img-studytwo{
+    border-radius: 0 !important;
+}
+
+.img-note{
+   font-size: 16px; 
+   font-weight: bold;
+}
+
+.table-responsive {
+    width: 100%;
+    overflow-x: auto;
+    margin: 20px 0;
+}
+
+.study-steps-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.study-steps-table th,
+.study-steps-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+}
+
+.study-steps-table th {
+    background-color: #f4f4f4;
+    font-weight: bold;
+}
+
+.study-steps-table th:first-child, 
+.study-steps-table td:first-child {
+    width: 20%;
+}
+
+.study-steps-table th {
+    text-align: center;
+}
+
+.study-steps-table td:nth-child(2) {
+    text-align: left;
+}
+.study-steps-table td:nth-child(1) {
+   font-weight: bold;
+   color: var(--primary-color);
+}
+
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.summary-table th,
+.summary-table td {
+    border: 1px solid #ddd;
+    padding: 10px;
+    text-align: center;
+}
+
+.summary-table th {
+    background-color: #ffffff;
+    font-weight: bold;
+}
+
+.summary-table th:first-child, 
+.summary-table td:first-child {
+    width: 20%;
+}
+
+.detail{
+    text-decoration: underline;
+    cursor: pointer;
+    color: inherit;  
+    font-weight: bold;
+}
+
+.detail:hover{
+    color: var(--primary-color);
+}
+

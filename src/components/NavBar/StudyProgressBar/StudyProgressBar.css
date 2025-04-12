@@ -1,0 +1,15 @@
+.study-progress-bar-container {
+    width: 100%;
+    height: .4rem;
+    overflow: hidden;
+    position: relative;
+}
+
+.study-progress-bar {
+    height: 100%;
+    background: var(--progress-bar-color);
+    border-radius: 0.3rem;
+    align-items: center;
+    justify-content: flex-end;
+    font-weight: bold;
+}

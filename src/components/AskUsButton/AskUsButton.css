@@ -1,0 +1,18 @@
+.ask-us-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: fixed;
+
+    bottom: 1.25rem;
+    right: 1.25rem;
+    z-index: 1;
+
+    width: 9rem;
+    height: 2.5rem;
+    font-weight: 500;
+}
+
+.ask-us-button .text{
+    padding-left: 0.25rem;
+}

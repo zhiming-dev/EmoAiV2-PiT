@@ -1,0 +1,27 @@
+.toggle {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 50px;
+    height: 24px;
+    border: 2px solid var(--text-color);
+    border-radius: 12px;
+    position: relative;
+    padding: 2px;
+    cursor: pointer;
+}
+
+.toggle>* {
+    width: 16px;
+    height: 16px;
+    color: var(--text-color);
+}
+
+.toggle-button {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    background: var(--text-color);
+    position: absolute;
+    transition: left 0.15s ease-out;
+}

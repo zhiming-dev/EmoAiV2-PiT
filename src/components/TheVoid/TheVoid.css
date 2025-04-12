@@ -1,0 +1,22 @@
+/* ====== The Nothing Project Styling ====== */
+.the_nothing_canvas{
+    display: block;
+    width: 100%;
+    height: 100vh;
+}
+
+.the_void_message{
+    width: 40%;
+    text-align: center;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: var(--text-color);
+}
+
+.the-void-button{
+    width: 10rem;
+}
+
+/* ====== The Nothing Project Styling ====== */

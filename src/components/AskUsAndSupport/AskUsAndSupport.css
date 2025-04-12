@@ -1,0 +1,17 @@
+.support-form-info-message{
+    font-size: 0.9rem;
+    margin: 0;
+    font-weight: 10;
+}
+
+.support-form-feedback-textarea{
+    height: 6rem;
+    max-height: 10rem;
+}
+
+.the-support-button{
+    width: 50%;
+    height: 2.4rem;
+    margin-top: 0.5rem;
+    margin-bottom: 0.5rem;
+}
